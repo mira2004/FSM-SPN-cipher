@@ -1,0 +1,31 @@
+Full experimental DDT for permutation finite automaton A_sigma
+Stream mode: one key, one continuous byte stream
+================================================================================
+
+Experiment parameters
+--------------------------------------------------------------------------------
+Number of keys               : 1
+Key                          : A6F46DFBCC6A318CEEB093063944EDCB
+Stream length                : 1000000 bytes
+Trials per Δx                : 1000000
+Round number r               : 1
+Initial control value n0     : 2E
+
+Main DDT result
+--------------------------------------------------------------------------------
+DP_max                       : 0.0060720000
+DP_max input difference Δx   : A8
+DP_max output difference Δy  : FF
+
+Entropy over nonzero Δx
+--------------------------------------------------------------------------------
+Entropy min                  : 7.9854166856
+Entropy avg                  : 7.9875506251
+Entropy max                  : 7.9893554877
+
+Reference
+--------------------------------------------------------------------------------
+For an ideal uniform distribution over the 255 nonzero output differences
+(dy = 0 is impossible for dx != 0 because the substitution is bijective):
+1 / 255 = 0.0039215686
+Maximum entropy = log2(255) = 7.9943534369

@@ -1,0 +1,23 @@
+{
+ "algo": "fsm",
+ "matrix": "key",
+ "samples": 100000,
+ "seed": 1,
+ "chunk": 500,
+ "rounds": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "bit_order": "msb",
+ "fsm_variant": "v2",
+ "format": 2,
+ "started": "2026-11-14T23:44:43",
+ "python": "3.14.4",
+ "numpy": "2.4.4"
+}

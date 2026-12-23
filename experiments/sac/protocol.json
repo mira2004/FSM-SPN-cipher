@@ -1,0 +1,80 @@
+{
+  "declared_on": "2026-11-13",
+  "method": "Strict avalanche criterion (Webster–Tavares); methodology after Huseynli et al., Cryptography 2026, 10(4), 52",
+  "samples": 100000,
+  "seed": 2026,
+  "chunk": 500,
+  "alpha": 0.01,
+  "family": "run",
+  "family_note": "matrix: alpha = 0.01 for each matrix (each round separately), N = 100000 -> d* = 790. run: alpha = 0.01 for all rounds of one run (Bonferroni correction for 16384*R cells and 128*R input bits), N = 100000 -> d* = 851 (FSM, R = 8) and 857 (AES, R = 10). The data do not depend on this choice; the choice is fixed before the run.",
+  "power": {
+    "target_deviation": 0.01,
+    "samples": 100000,
+    "family_matrix": 0.9085,
+    "family_run_fsm_8_rounds": 0.8279,
+    "family_run_aes_10_rounds": 0.818,
+    "note": "Exact binomial probability of rejecting one SAC cell with bias 0.01 (stats.power_exact). 90.85% refers to family = matrix; with family = run, when all rounds are checked, it is 82.79% (FSM, 8 rounds) and 81.80% (AES-128, 10 rounds)."
+  },
+  "bit_order": "msb",
+  "matrices": [
+    "pt",
+    "key"
+  ],
+  "rounds": {
+    "fsm": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "aes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  "results": "results",
+  "note": "128x128 matrices: P(output bit j changes | input bit i is inverted). For each sample s: random P_s, K_s (numpy PCG64, SeedSequence([seed, matrix, chunk])); the same P_s, K_s for FSM and AES. All rounds in sequence (FSM 1–8, AES 1–10; FSM: state after AddRoundKey of round r of the full cipher, as in PRT). The main criterion is the exact binomial test with the Bonferroni correction (field criterion). Descriptive: the number of cells with |z|>3 and its expected value, sigma*sqrt(2 ln M). With N = 100000, a bias of 0.01 in one cell is detected with power 90.85% for family = matrix (see field power).",
+  "criterion": "exact two-sided binomial test per cell, Bonferroni over M = 16384 cells: reject if |n_ij - N/2| >= d*, P(|X - N/2| >= d*) <= alpha/M, X ~ Bin(N, 1/2); N = 100000 -> d* = 790",
+  "amendments": [
+    {
+      "date": "2026-11-13",
+      "before_run": true,
+      "change": "Before the first run: the normal approximation z* was replaced by the exact binomial threshold (d* = 790 instead of 789); KS p-values and the numbers of |z|>3 were removed (the cells are dependent); all rounds are checked in sequence instead of selected ones."
+    },
+    {
+      "date": "2026-11-14",
+      "before": "first run of the version with Hamming distance histograms",
+      "change": "Before the first run of the version with Hamming distance histograms: Hamming distance histograms (avalanche effect for plaintext, key and rounds) with a chi-square test were added to the same pass; the chunk format was changed to .npz. SAC runs with seed = 1 and seed = 2026 had already been performed by this time."
+    },
+    {
+      "date": "2026-11-14",
+      "change": "Clarified which mode the power refers to (field power); the comparison is reproduced with --seed 1 (field comparison); the protocol sheet in Excel and run_parameters.csv show the actual parameters of each series from meta.json and stats.json."
+    }
+  ],
+  "avalanche": "The same pass: Hamming distance between the outputs for each input bit (plaintext and key) and each round. Ideal Bin(128, 1/2): mean 64, standard deviation sqrt(32) = 5.657. Criterion: chi-square goodness-of-fit test of the histogram of each input bit against Bin(128, 1/2), groups with expected frequency >= 20, alpha = 0.01 with the Bonferroni correction for 128 input bits (p < 7.8125e-5 means rejection). Descriptive: mean and standard deviation for each bit and overall (methodology: Huseynli et al., 2026, Section 6.2).",
+  "comparison": {
+    "family": "run",
+    "seed": 1,
+    "samples": 100000,
+    "commands": [
+      "python -m experiments.sac.run_sac --algo fsm --matrix pt  --seed 1 --workers 0",
+      "python -m experiments.sac.run_sac --algo fsm --matrix key --seed 1 --workers 0",
+      "python -m experiments.sac.run_sac --algo aes --matrix pt  --seed 1 --workers 0",
+      "python -m experiments.sac.run_sac --algo aes --matrix key --seed 1 --workers 0",
+      "python -m experiments.sac.summarize"
+    ],
+    "note": "The comparison of the FSM cipher and AES-128 is reproduced with family = run and an explicit --seed 1 (the default seed in this file is 2026)."
+  }
+}

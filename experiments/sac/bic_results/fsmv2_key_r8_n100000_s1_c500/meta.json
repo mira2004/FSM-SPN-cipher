@@ -1,0 +1,11 @@
+{
+  "variant": "v2",
+  "matrix": "key",
+  "rounds": [
+    8
+  ],
+  "samples": 100000,
+  "seed": 1,
+  "chunk": 500,
+  "bit_order": "msb"
+}

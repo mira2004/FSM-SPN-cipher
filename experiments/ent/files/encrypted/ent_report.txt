@@ -1,0 +1,313 @@
+Key K = 36223E066AA19225B6CBBB2938678999, IV = 17E46A9E13DA0CD6C0CE629001A0A7A5
+
+======================================================================
+T1_lower.txt — source file: T1_lower.txt
+======================================================================
+Entropy = 3.000000 bits per byte.
+
+
+
+Optimum compression would reduce the size
+
+of this 5120 byte file by 62 percent.
+
+
+
+Chi square distribution for 5120 samples is 158720.00, and randomly
+
+would exceed this value less than 0.01 percent of the times.
+
+
+
+Arithmetic mean value of data bytes is 100.5000 (127.5 = random).
+
+Monte Carlo value for Pi is 4.000000000 (error 27.32 percent).
+
+Serial correlation coefficient is 0.833333 (totally uncorrelated = 0.0).
+
+
+======================================================================
+T1_lower.txt — FSMv2 CBC, C: T1_lower_FSMv2_cbc.bin
+======================================================================
+Entropy = 7.963326 bits per byte.
+
+
+
+Optimum compression would reduce the size
+
+of this 5120 byte file by 0 percent.
+
+
+
+Chi square distribution for 5120 samples is 254.00, and randomly
+
+would exceed this value 50.59 percent of the times.
+
+
+
+Arithmetic mean value of data bytes is 127.4764 (127.5 = random).
+
+Monte Carlo value for Pi is 3.184056272 (error 1.35 percent).
+
+Serial correlation coefficient is -0.006282 (totally uncorrelated = 0.0).
+
+
+======================================================================
+T1_lower.txt — FSMv2 CBC, C xor P: T1_lower_FSMv2_cbc_xor.bin
+======================================================================
+Entropy = 7.971333 bits per byte.
+
+
+
+Optimum compression would reduce the size
+
+of this 5120 byte file by 0 percent.
+
+
+
+Chi square distribution for 5120 samples is 203.50, and randomly
+
+would exceed this value 99.23 percent of the times.
+
+
+
+Arithmetic mean value of data bytes is 127.3928 (127.5 = random).
+
+Monte Carlo value for Pi is 3.127784291 (error 0.44 percent).
+
+Serial correlation coefficient is -0.019248 (totally uncorrelated = 0.0).
+
+
+======================================================================
+T2.txt — source file: T2.txt
+======================================================================
+Entropy = 0.000000 bits per byte.
+
+
+
+Optimum compression would reduce the size
+
+of this 5120 byte file by 100 percent.
+
+
+
+Chi square distribution for 5120 samples is 1305600.00, and randomly
+
+would exceed this value less than 0.01 percent of the times.
+
+
+
+Arithmetic mean value of data bytes is 48.0000 (127.5 = random).
+
+Monte Carlo value for Pi is 4.000000000 (error 27.32 percent).
+
+Serial correlation coefficient is undefined (all values equal!).
+
+
+======================================================================
+T2.txt — FSMv2 CBC, C: T2_FSMv2_cbc.bin
+======================================================================
+Entropy = 7.968204 bits per byte.
+
+
+
+Optimum compression would reduce the size
+
+of this 5120 byte file by 0 percent.
+
+
+
+Chi square distribution for 5120 samples is 225.70, and randomly
+
+would exceed this value 90.67 percent of the times.
+
+
+
+Arithmetic mean value of data bytes is 127.9445 (127.5 = random).
+
+Monte Carlo value for Pi is 3.038686987 (error 3.28 percent).
+
+Serial correlation coefficient is -0.000087 (totally uncorrelated = 0.0).
+
+
+======================================================================
+T2.txt — FSMv2 CBC, C xor P: T2_FSMv2_cbc_xor.bin
+======================================================================
+Entropy = 7.968204 bits per byte.
+
+
+
+Optimum compression would reduce the size
+
+of this 5120 byte file by 0 percent.
+
+
+
+Chi square distribution for 5120 samples is 225.70, and randomly
+
+would exceed this value 90.67 percent of the times.
+
+
+
+Arithmetic mean value of data bytes is 127.7008 (127.5 = random).
+
+Monte Carlo value for Pi is 3.043376319 (error 3.13 percent).
+
+Serial correlation coefficient is -0.000262 (totally uncorrelated = 0.0).
+
+
+======================================================================
+T3.txt — source file: T3.txt
+======================================================================
+Entropy = 0.000000 bits per byte.
+
+
+
+Optimum compression would reduce the size
+
+of this 5120 byte file by 100 percent.
+
+
+
+Chi square distribution for 5120 samples is 1305600.00, and randomly
+
+would exceed this value less than 0.01 percent of the times.
+
+
+
+Arithmetic mean value of data bytes is 49.0000 (127.5 = random).
+
+Monte Carlo value for Pi is 4.000000000 (error 27.32 percent).
+
+Serial correlation coefficient is undefined (all values equal!).
+
+
+======================================================================
+T3.txt — FSMv2 CBC, C: T3_FSMv2_cbc.bin
+======================================================================
+Entropy = 7.965897 bits per byte.
+
+
+
+Optimum compression would reduce the size
+
+of this 5120 byte file by 0 percent.
+
+
+
+Chi square distribution for 5120 samples is 235.50, and randomly
+
+would exceed this value 80.42 percent of the times.
+
+
+
+Arithmetic mean value of data bytes is 126.1281 (127.5 = random).
+
+Monte Carlo value for Pi is 3.212192263 (error 2.25 percent).
+
+Serial correlation coefficient is -0.000623 (totally uncorrelated = 0.0).
+
+
+======================================================================
+T3.txt — FSMv2 CBC, C xor P: T3_FSMv2_cbc_xor.bin
+======================================================================
+Entropy = 7.965897 bits per byte.
+
+
+
+Optimum compression would reduce the size
+
+of this 5120 byte file by 0 percent.
+
+
+
+Chi square distribution for 5120 samples is 235.50, and randomly
+
+would exceed this value 80.42 percent of the times.
+
+
+
+Arithmetic mean value of data bytes is 125.4836 (127.5 = random).
+
+Monte Carlo value for Pi is 3.216881594 (error 2.40 percent).
+
+Serial correlation coefficient is -0.000301 (totally uncorrelated = 0.0).
+
+
+======================================================================
+T4.txt — source file: T4.txt
+======================================================================
+Entropy = 3.000000 bits per byte.
+
+
+
+Optimum compression would reduce the size
+
+of this 5120 byte file by 62 percent.
+
+
+
+Chi square distribution for 5120 samples is 400745.50, and randomly
+
+would exceed this value less than 0.01 percent of the times.
+
+
+
+Arithmetic mean value of data bytes is 63.8020 (127.5 = random).
+
+Monte Carlo value for Pi is 4.000000000 (error 27.32 percent).
+
+Serial correlation coefficient is 0.548847 (totally uncorrelated = 0.0).
+
+
+======================================================================
+T4.txt — FSMv2 CBC, C: T4_FSMv2_cbc.bin
+======================================================================
+Entropy = 7.961490 bits per byte.
+
+
+
+Optimum compression would reduce the size
+
+of this 5120 byte file by 0 percent.
+
+
+
+Chi square distribution for 5120 samples is 270.40, and randomly
+
+would exceed this value 24.26 percent of the times.
+
+
+
+Arithmetic mean value of data bytes is 127.9357 (127.5 = random).
+
+Monte Carlo value for Pi is 3.127784291 (error 0.44 percent).
+
+Serial correlation coefficient is 0.000904 (totally uncorrelated = 0.0).
+
+
+======================================================================
+T4.txt — FSMv2 CBC, C xor P: T4_FSMv2_cbc_xor.bin
+======================================================================
+Entropy = 7.962299 bits per byte.
+
+
+
+Optimum compression would reduce the size
+
+of this 5120 byte file by 0 percent.
+
+
+
+Chi square distribution for 5120 samples is 269.60, and randomly
+
+would exceed this value 25.34 percent of the times.
+
+
+
+Arithmetic mean value of data bytes is 128.6838 (127.5 = random).
+
+Monte Carlo value for Pi is 3.109026964 (error 1.04 percent).
+
+Serial correlation coefficient is 0.000811 (totally uncorrelated = 0.0).
+

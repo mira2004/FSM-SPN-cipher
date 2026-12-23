@@ -1,0 +1,25 @@
+{
+ "algo": "aes",
+ "matrix": "pt",
+ "samples": 100000,
+ "seed": 1,
+ "chunk": 500,
+ "rounds": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "bit_order": "msb",
+ "fsm_variant": "text",
+ "format": 2,
+ "started": "2026-11-14T14:42:19",
+ "python": "3.14.4",
+ "numpy": "2.5.4"
+}

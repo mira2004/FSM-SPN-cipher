@@ -1,0 +1,59 @@
+{
+  "seeds": {
+    "plaintext-avalanche": 10,
+    "key-avalanche": 11,
+    "pt-ct-correlation": 8,
+    "cbc-zero": 10,
+    "random-bbs": 8,
+    "low-density": 12,
+    "low-density-keys": 12,
+    "high-density": 4,
+    "high-density-keys": 4
+  },
+  "seeds_note": "BBS seeds of the runs reported in the article (one run per category). Additional runs with seeds 3-13 were also performed; isolated proportion failures occurred in some of them for both FSM and AES-128.",
+  "mode": "full",
+  "modes": {
+    "key-avalanche": "full",
+    "plaintext-avalanche": "full",
+    "pt-ct-correlation": "60",
+    "cbc-zero": "60",
+    "random-bbs": "60",
+    "low-density": "60",
+    "high-density": "60",
+    "low-density-keys": "60",
+    "high-density-keys": "60"
+  },
+  "bit_order": "msb",
+  "alpha": 0.01,
+  "uniformity_threshold": 0.0001,
+  "categories": [
+    "key-avalanche",
+    "plaintext-avalanche",
+    "pt-ct-correlation",
+    "cbc-zero",
+    "random-bbs",
+    "low-density",
+    "high-density",
+    "low-density-keys",
+    "high-density-keys"
+  ],
+  "sequences": {
+    "key-avalanche": 384,
+    "plaintext-avalanche": 384,
+    "pt-ct-correlation": 128,
+    "cbc-zero": 300,
+    "random-bbs": 128,
+    "low-density": 128,
+    "high-density": 128,
+    "low-density-keys": 128,
+    "high-density-keys": 128
+  },
+  "prt": {
+    "declared_on": "2026-11-12",
+    "category": "low-density",
+    "seed": 11,
+    "mode": "full",
+    "results": "results_prt_soto300_r1-4",
+    "note": "Partial-round testing according to NISTIR 6483 Section 4: Low Density Plaintext, 300 sequences, 188 checks, criterion of Soto and Bassham (2000); run with the parameters --sequences 300 --criterion soto2000."
+  }
+}

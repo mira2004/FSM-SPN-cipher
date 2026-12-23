@@ -1,0 +1,524 @@
+Key K             : 000102030405060708090A0B0C0D0E0F
+Number of rounds R: 8
+Key expansion     : AES-128, SubWord table: S_0 of A_sigma
+A_mu group offsets: (1, 1, 2, 3)
+
+=== KeyExpansion ===
+k_0 = 000102030405060708090A0B0C0D0E0F
+k_1 = A5342D37A1312B30A938213BA5352F34
+k_2 = EB5C4FB54A6D6485E35545BE46606A8A
+k_3 = 88305DB6C25D393321087C8D67681607
+k_4 = C3EDD36401B0EA5720B896DA47D080DD
+k_5 = 3839CCE5398926B21931B0685EE130B5
+k_6 = ED63F79BD4EAD129CDDB6141933A51F4
+k_7 = 245DCDE0F0B71CC93D6C7D88AE562C7C
+k_8 = 95C1F1F36576ED3A581A90B2F64CBCCE
+
+Plaintext X       : 00112233445566778899AABBCCDDEEFF
+Ciphertext Y      : E28C68C291985D30368972139460DBC7
+
+=== Encryption ===
+
+--- Round 0 (initial key addition) ---
+[AddRoundKey] 00102030405060708090A0B0C0D0E0F0
+    k_0: 000102030405060708090A0B0C0D0E0F
+    00 40 80 C0
+    10 50 90 D0
+    20 60 A0 E0
+    30 70 B0 F0
+
+--- Round 1 ---
+[FA-Sub] 1C6D8798393AF1FF28ECC81C31DE71D0
+    n_0: C1
+    n_t (t=0..15): C1 46 98 25 E7 00 29 AC E3 AC 39 68 08 0B 39 B8
+    1C 39 28 31
+    6D 3A EC DE
+    87 F1 C8 71
+    98 FF 1C D0
+[FA-BytePermute] 6D87981C3AF1FF39C81C28ECD031DE71
+    q_mu,0: q3
+    u_mu: 10
+    transition: q3 -> q1
+    algorithm: q1 — column shifts
+    6D 3A C8 D0
+    87 F1 1C 31
+    98 FF 28 DE
+    1C 39 EC 71
+[FA-Diffuse] D3E1D298823BCC8F7BED5CC27A03AD09
+    q_rho,0: 12
+    mode: rot4
+    D3 82 7B 7A
+    E1 3B ED 03
+    D2 CC 5C AD
+    98 8F C2 09
+[AddRoundKey] 76D5FFAF230AE7BFD2D57DF9DF36823D
+    k_1: A5342D37A1312B30A938213BA5352F34
+    76 23 D2 DF
+    D5 0A D5 36
+    FF E7 7D 82
+    AF BF F9 3D
+
+--- Round 2 ---
+[FA-Sub] 5B1D1968F5B791EF79BA6B6698FB313F
+    n_0: 73
+    n_t (t=0..15): 73 D7 C8 5B 29 15 97 AB 3C 65 85 59 13 44 1D D3
+    5B F5 79 98
+    1D B7 BA FB
+    19 91 6B 31
+    68 EF 66 3F
+[FA-BytePermute] B766FBF5BA6B9819EF313F1D9179685B
+    q_mu,0: q1
+    u_mu: 01
+    transition: q1 -> q2
+    algorithm: q2 — main-diagonal groups
+    B7 BA EF 91
+    66 6B 31 79
+    FB 98 3F 68
+    F5 19 1D 5B
+[FA-Diffuse] 568B127B5CEE1CD0C86BA40D2B402AD5
+    q_rho,0: 08
+    mode: rot4
+    56 5C C8 2B
+    8B EE 6B 40
+    12 1C A4 2A
+    7B D0 0D D5
+[AddRoundKey] BDD75DCE168378552B3EE1B36D20405F
+    k_2: EB5C4FB54A6D6485E35545BE46606A8A
+    BD 16 2B 6D
+    D7 83 3E 20
+    5D 78 E1 40
+    CE 55 B3 5F
+
+--- Round 3 ---
+[FA-Sub] A353164E694B01BC4020BF43F4F07D20
+    n_0: 00
+    n_t (t=0..15): 00 AA 7D 7D 0D 76 67 05 AF 0E D0 99 77 49 36 8E
+    A3 69 40 F4
+    53 4B 20 F0
+    16 01 BF 7D
+    4E BC 43 20
+[FA-BytePermute] 53164EA34B01BC69BF43402020F4F07D
+    q_mu,0: q2
+    u_mu: 11
+    transition: q2 -> q1
+    algorithm: q1 — column shifts
+    53 4B BF 20
+    16 01 43 F4
+    4E BC 40 F0
+    A3 69 20 7D
+[FA-Diffuse] 32FC4CEEC4BFE80F32F6E95442EC467B
+    q_rho,0: 10
+    mode: rot4
+    32 C4 32 42
+    FC BF F6 EC
+    4C E8 E9 46
+    EE 0F 54 7B
+[AddRoundKey] BACC115806E2D13C13FE95D92584507C
+    k_3: 88305DB6C25D393321087C8D67681607
+    BA 06 13 25
+    CC E2 FE 84
+    11 D1 95 50
+    58 3C D9 7C
+
+--- Round 4 ---
+[FA-Sub] AB39B4DFA46302CC991FE2B596E4FFD2
+    n_0: 70
+    n_t (t=0..15): 70 E2 42 27 3E 60 B0 28 A3 28 75 21 C1 BA AF C1
+    AB A4 99 96
+    39 63 1F E4
+    B4 02 E2 FF
+    DF CC B5 D2
+[FA-BytePermute] 39B4DFAB6302CCA4E2B5991FD296E4FF
+    q_mu,0: q1
+    u_mu: 00
+    transition: q1 -> q1
+    algorithm: q1 — column shifts
+    39 63 E2 D2
+    B4 02 B5 96
+    DF CC 99 E4
+    AB A4 1F FF
+[FA-Diffuse] AA7361ECE7A50CD1CA38471EA8127340
+    q_rho,0: 05
+    mode: rot4
+    AA E7 CA A8
+    73 A5 38 12
+    61 0C 47 73
+    EC D1 1E 40
+[AddRoundKey] 699EB288E615E686EA80D1C4EFC2F39D
+    k_4: C3EDD36401B0EA5720B896DA47D080DD
+    69 E6 EA EF
+    9E 15 80 C2
+    B2 E6 D1 F3
+    88 86 C4 9D
+
+--- Round 5 ---
+[FA-Sub] 1725BB3A9605B96AF282F37DCE9D2D79
+    n_0: 12
+    n_t (t=0..15): 12 23 D7 F4 3E AB A5 77 AF 53 E3 EA 9D E3 FB FF
+    17 96 F2 CE
+    25 05 82 9D
+    BB B9 F3 2D
+    3A 6A 7D 79
+[FA-BytePermute] 25BB3A1705B96A96F37DF28279CE9D2D
+    q_mu,0: q1
+    u_mu: 00
+    transition: q1 -> q1
+    algorithm: q1 — column shifts
+    25 05 F3 79
+    BB B9 7D CE
+    3A 6A F2 9D
+    17 96 82 2D
+[FA-Diffuse] 8250CD57DC98D6FEBC6F47BE6A3396F6
+    q_rho,0: 0B
+    mode: rot4
+    82 DC BC 6A
+    50 98 6F 33
+    CD D6 47 96
+    57 FE BE F6
+[AddRoundKey] BA6901B2E511F04CA55EF7D634D2A643
+    k_5: 3839CCE5398926B21931B0685EE130B5
+    BA E5 A5 34
+    69 11 5E D2
+    01 F0 F7 A6
+    B2 4C D6 43
+
+--- Round 6 ---
+[FA-Sub] 059FCB5942036BBB5E6F42C51246F679
+    n_0: 0A
+    n_t (t=0..15): 0A 24 E4 89 61 7D 4C A0 83 FA 4A F8 71 E8 7C 54
+    05 42 5E 12
+    9F 03 6F 46
+    CB 6B 42 F6
+    59 BB C5 79
+[FA-BytePermute] 420342795E6FF6591246CBBB059F6BC5
+    q_mu,0: q1
+    u_mu: 11
+    transition: q1 -> q0
+    algorithm: q0 — row shifts
+    42 5E 12 05
+    03 6F 46 9F
+    42 F6 CB 6B
+    79 59 BB C5
+[FA-Diffuse] 3AFD07DB3F14137CF42C251C37DCEDCD
+    q_rho,0: 13
+    mode: rot4
+    3A 3F F4 37
+    FD 14 2C DC
+    07 13 25 ED
+    DB 7C 1C CD
+[AddRoundKey] D79EF040EBFEC25539F7445DA4E6BC39
+    k_6: ED63F79BD4EAD129CDDB6141933A51F4
+    D7 EB 39 A4
+    9E FE F7 E6
+    F0 C2 44 BC
+    40 55 5D 39
+
+--- Round 7 ---
+[FA-Sub] A9F34BC8E68299042D3C925E76BF7BD7
+    n_0: 6C
+    n_t (t=0..15): 6C F6 5E 80 64 17 DC 02 93 81 1F 72 12 61 B5 26
+    A9 E6 2D 76
+    F3 82 3C BF
+    4B 99 92 7B
+    C8 04 5E D7
+[FA-BytePermute] BF5E82767B2DC8A9D79904F33C92E64B
+    q_mu,0: q0
+    u_mu: 11
+    transition: q0 -> q3
+    algorithm: q3 — anti-diagonal groups
+    BF 7B D7 3C
+    5E 2D 99 92
+    82 C8 04 E6
+    76 A9 F3 4B
+[FA-Diffuse] 0FBA92716D645B417FA00BBCA27DFFA4
+    q_rho,0: 06
+    mode: rot4
+    0F 6D 7F A2
+    BA 64 A0 7D
+    92 5B 0B FF
+    71 41 BC A4
+[AddRoundKey] 2BE75F919DD3478842CC76340C2BD3D8
+    k_7: 245DCDE0F0B71CC93D6C7D88AE562C7C
+    2B 9D 42 0C
+    E7 D3 CC 2B
+    5F 47 76 D3
+    91 88 34 D8
+
+--- Round 8 ---
+[FA-Sub] 622CE20A774D67A1F4EE99096E93B031
+    n_0: 78
+    n_t (t=0..15): 78 7A AF D4 E5 6B A0 60 CF 6F 4B 66 CD EB 85 9E
+    62 77 F4 6E
+    2C 4D EE 93
+    E2 67 99 B0
+    0A A1 09 31
+[FA-BytePermute] 774D9931F4EEB00A6E93E2A1622C6709
+    q_mu,0: q3
+    u_mu: 01
+    transition: q3 -> q0
+    algorithm: q0 — row shifts
+    77 F4 6E 62
+    4D EE 93 2C
+    99 B0 E2 67
+    31 0A A1 09
+[AddRoundKey] E28C68C291985D30368972139460DBC7
+    k_8: 95C1F1F36576ED3A581A90B2F64CBCCE
+    E2 91 36 94
+    8C 98 89 60
+    68 5D 72 DB
+    C2 30 13 C7
+
+Input of D_K      : E28C68C291985D30368972139460DBC7
+Decrypted         : 00112233445566778899AABBCCDDEEFF
+Matches X         : yes
+
+=== Decryption ===
+
+--- Round 8 ---
+[AddRoundKey] 774D9931F4EEB00A6E93E2A1622C6709
+    k_8: 95C1F1F36576ED3A581A90B2F64CBCCE
+    77 F4 6E 62
+    4D EE 93 2C
+    99 B0 E2 67
+    31 0A A1 09
+[InvFA-BytePermute] 622CE20A774D67A1F4EE99096E93B031
+    q_mu: q0
+    u_mu: 01
+    inverse transition: q0 -> q3
+    algorithm: q0 — row shifts
+    62 77 F4 6E
+    2C 4D EE 93
+    E2 67 99 B0
+    0A A1 09 31
+[InvFA-Sub] 2BE75F919DD3478842CC76340C2BD3D8
+    n_0: 78
+    n_t (t=0..15): 78 7A AF D4 E5 6B A0 60 CF 6F 4B 66 CD EB 85 9E
+    2B 9D 42 0C
+    E7 D3 CC 2B
+    5F 47 76 D3
+    91 88 34 D8
+
+--- Round 7 ---
+[AddRoundKey] 0FBA92716D645B417FA00BBCA27DFFA4
+    k_7: 245DCDE0F0B71CC93D6C7D88AE562C7C
+    0F 6D 7F A2
+    BA 64 A0 7D
+    92 5B 0B FF
+    71 41 BC A4
+[InvFA-Diffuse] BF5E82767B2DC8A9D79904F33C92E64B
+    q_rho,0: 06
+    mode: rot4
+    BF 7B D7 3C
+    5E 2D 99 92
+    82 C8 04 E6
+    76 A9 F3 4B
+[InvFA-BytePermute] A9F34BC8E68299042D3C925E76BF7BD7
+    q_mu: q3
+    u_mu: 11
+    inverse transition: q3 -> q0
+    algorithm: q3 — anti-diagonal groups
+    A9 E6 2D 76
+    F3 82 3C BF
+    4B 99 92 7B
+    C8 04 5E D7
+[InvFA-Sub] D79EF040EBFEC25539F7445DA4E6BC39
+    n_0: 6C
+    n_t (t=0..15): 6C F6 5E 80 64 17 DC 02 93 81 1F 72 12 61 B5 26
+    D7 EB 39 A4
+    9E FE F7 E6
+    F0 C2 44 BC
+    40 55 5D 39
+
+--- Round 6 ---
+[AddRoundKey] 3AFD07DB3F14137CF42C251C37DCEDCD
+    k_6: ED63F79BD4EAD129CDDB6141933A51F4
+    3A 3F F4 37
+    FD 14 2C DC
+    07 13 25 ED
+    DB 7C 1C CD
+[InvFA-Diffuse] 420342795E6FF6591246CBBB059F6BC5
+    q_rho,0: 13
+    mode: rot4
+    42 5E 12 05
+    03 6F 46 9F
+    42 F6 CB 6B
+    79 59 BB C5
+[InvFA-BytePermute] 059FCB5942036BBB5E6F42C51246F679
+    q_mu: q0
+    u_mu: 11
+    inverse transition: q0 -> q1
+    algorithm: q0 — row shifts
+    05 42 5E 12
+    9F 03 6F 46
+    CB 6B 42 F6
+    59 BB C5 79
+[InvFA-Sub] BA6901B2E511F04CA55EF7D634D2A643
+    n_0: 0A
+    n_t (t=0..15): 0A 24 E4 89 61 7D 4C A0 83 FA 4A F8 71 E8 7C 54
+    BA E5 A5 34
+    69 11 5E D2
+    01 F0 F7 A6
+    B2 4C D6 43
+
+--- Round 5 ---
+[AddRoundKey] 8250CD57DC98D6FEBC6F47BE6A3396F6
+    k_5: 3839CCE5398926B21931B0685EE130B5
+    82 DC BC 6A
+    50 98 6F 33
+    CD D6 47 96
+    57 FE BE F6
+[InvFA-Diffuse] 25BB3A1705B96A96F37DF28279CE9D2D
+    q_rho,0: 0B
+    mode: rot4
+    25 05 F3 79
+    BB B9 7D CE
+    3A 6A F2 9D
+    17 96 82 2D
+[InvFA-BytePermute] 1725BB3A9605B96AF282F37DCE9D2D79
+    q_mu: q1
+    u_mu: 00
+    inverse transition: q1 -> q1
+    algorithm: q1 — column shifts
+    17 96 F2 CE
+    25 05 82 9D
+    BB B9 F3 2D
+    3A 6A 7D 79
+[InvFA-Sub] 699EB288E615E686EA80D1C4EFC2F39D
+    n_0: 12
+    n_t (t=0..15): 12 23 D7 F4 3E AB A5 77 AF 53 E3 EA 9D E3 FB FF
+    69 E6 EA EF
+    9E 15 80 C2
+    B2 E6 D1 F3
+    88 86 C4 9D
+
+--- Round 4 ---
+[AddRoundKey] AA7361ECE7A50CD1CA38471EA8127340
+    k_4: C3EDD36401B0EA5720B896DA47D080DD
+    AA E7 CA A8
+    73 A5 38 12
+    61 0C 47 73
+    EC D1 1E 40
+[InvFA-Diffuse] 39B4DFAB6302CCA4E2B5991FD296E4FF
+    q_rho,0: 05
+    mode: rot4
+    39 63 E2 D2
+    B4 02 B5 96
+    DF CC 99 E4
+    AB A4 1F FF
+[InvFA-BytePermute] AB39B4DFA46302CC991FE2B596E4FFD2
+    q_mu: q1
+    u_mu: 00
+    inverse transition: q1 -> q1
+    algorithm: q1 — column shifts
+    AB A4 99 96
+    39 63 1F E4
+    B4 02 E2 FF
+    DF CC B5 D2
+[InvFA-Sub] BACC115806E2D13C13FE95D92584507C
+    n_0: 70
+    n_t (t=0..15): 70 E2 42 27 3E 60 B0 28 A3 28 75 21 C1 BA AF C1
+    BA 06 13 25
+    CC E2 FE 84
+    11 D1 95 50
+    58 3C D9 7C
+
+--- Round 3 ---
+[AddRoundKey] 32FC4CEEC4BFE80F32F6E95442EC467B
+    k_3: 88305DB6C25D393321087C8D67681607
+    32 C4 32 42
+    FC BF F6 EC
+    4C E8 E9 46
+    EE 0F 54 7B
+[InvFA-Diffuse] 53164EA34B01BC69BF43402020F4F07D
+    q_rho,0: 10
+    mode: rot4
+    53 4B BF 20
+    16 01 43 F4
+    4E BC 40 F0
+    A3 69 20 7D
+[InvFA-BytePermute] A353164E694B01BC4020BF43F4F07D20
+    q_mu: q1
+    u_mu: 11
+    inverse transition: q1 -> q2
+    algorithm: q1 — column shifts
+    A3 69 40 F4
+    53 4B 20 F0
+    16 01 BF 7D
+    4E BC 43 20
+[InvFA-Sub] BDD75DCE168378552B3EE1B36D20405F
+    n_0: 00
+    n_t (t=0..15): 00 AA 7D 7D 0D 76 67 05 AF 0E D0 99 77 49 36 8E
+    BD 16 2B 6D
+    D7 83 3E 20
+    5D 78 E1 40
+    CE 55 B3 5F
+
+--- Round 2 ---
+[AddRoundKey] 568B127B5CEE1CD0C86BA40D2B402AD5
+    k_2: EB5C4FB54A6D6485E35545BE46606A8A
+    56 5C C8 2B
+    8B EE 6B 40
+    12 1C A4 2A
+    7B D0 0D D5
+[InvFA-Diffuse] B766FBF5BA6B9819EF313F1D9179685B
+    q_rho,0: 08
+    mode: rot4
+    B7 BA EF 91
+    66 6B 31 79
+    FB 98 3F 68
+    F5 19 1D 5B
+[InvFA-BytePermute] 5B1D1968F5B791EF79BA6B6698FB313F
+    q_mu: q2
+    u_mu: 01
+    inverse transition: q2 -> q1
+    algorithm: q2 — main-diagonal groups
+    5B F5 79 98
+    1D B7 BA FB
+    19 91 6B 31
+    68 EF 66 3F
+[InvFA-Sub] 76D5FFAF230AE7BFD2D57DF9DF36823D
+    n_0: 73
+    n_t (t=0..15): 73 D7 C8 5B 29 15 97 AB 3C 65 85 59 13 44 1D D3
+    76 23 D2 DF
+    D5 0A D5 36
+    FF E7 7D 82
+    AF BF F9 3D
+
+--- Round 1 ---
+[AddRoundKey] D3E1D298823BCC8F7BED5CC27A03AD09
+    k_1: A5342D37A1312B30A938213BA5352F34
+    D3 82 7B 7A
+    E1 3B ED 03
+    D2 CC 5C AD
+    98 8F C2 09
+[InvFA-Diffuse] 6D87981C3AF1FF39C81C28ECD031DE71
+    q_rho,0: 12
+    mode: rot4
+    6D 3A C8 D0
+    87 F1 1C 31
+    98 FF 28 DE
+    1C 39 EC 71
+[InvFA-BytePermute] 1C6D8798393AF1FF28ECC81C31DE71D0
+    q_mu: q1
+    u_mu: 10
+    inverse transition: q1 -> q3
+    algorithm: q1 — column shifts
+    1C 39 28 31
+    6D 3A EC DE
+    87 F1 C8 71
+    98 FF 1C D0
+[InvFA-Sub] 00102030405060708090A0B0C0D0E0F0
+    n_0: C1
+    n_t (t=0..15): C1 46 98 25 E7 00 29 AC E3 AC 39 68 08 0B 39 B8
+    00 40 80 C0
+    10 50 90 D0
+    20 60 A0 E0
+    30 70 B0 F0
+
+--- Round 0 (initial key addition) ---
+[AddRoundKey] 00112233445566778899AABBCCDDEEFF
+    k_0: 000102030405060708090A0B0C0D0E0F
+    00 44 88 CC
+    11 55 99 DD
+    22 66 AA EE
+    33 77 BB FF

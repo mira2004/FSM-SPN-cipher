@@ -1,0 +1,36 @@
+Transition table of the automaton without outputs A_mu (4 states, 4 input symbols).
+Cell (q_a, u) = delta_mu(q_a, u) = q_((a + val(u)) mod 4). Rows: states. Columns: input symbols u.
+
+      | u=00 | u=01 | u=10 | u=11 |
+------------------------------------
+  q0  |  q0  |  q1  |  q2  |  q3  |
+  q1  |  q1  |  q2  |  q3  |  q0  |
+  q2  |  q2  |  q3  |  q0  |  q1  |
+  q3  |  q3  |  q0  |  q1  |  q2  |
+
+Group offsets (o_0, o_1, o_2, o_3) = (1, 1, 2, 3): within group G_(a,g), bytes are cyclically shifted left by o_g positions.
+Byte positions (i, j) of the 4x4 data matrix in the groups G_(a,0..3) selected by each state:
+
+q0 (rows):
+  G_(0,0), offset 1: (0,0) (0,1) (0,2) (0,3)
+  G_(0,1), offset 1: (1,0) (1,1) (1,2) (1,3)
+  G_(0,2), offset 2: (2,0) (2,1) (2,2) (2,3)
+  G_(0,3), offset 3: (3,0) (3,1) (3,2) (3,3)
+
+q1 (columns):
+  G_(1,0), offset 1: (0,0) (1,0) (2,0) (3,0)
+  G_(1,1), offset 1: (0,1) (1,1) (2,1) (3,1)
+  G_(1,2), offset 2: (0,2) (1,2) (2,2) (3,2)
+  G_(1,3), offset 3: (0,3) (1,3) (2,3) (3,3)
+
+q2 (main-diagonal groups):
+  G_(2,0), offset 1: (0,0) (1,1) (2,2) (3,3)
+  G_(2,1), offset 1: (0,1) (1,2) (2,3) (3,0)
+  G_(2,2), offset 2: (1,0) (2,1) (3,2) (0,3)
+  G_(2,3), offset 3: (0,2) (1,3) (2,0) (3,1)
+
+q3 (anti-diagonal groups):
+  G_(3,0), offset 1: (0,3) (1,2) (2,1) (3,0)
+  G_(3,1), offset 1: (0,0) (1,3) (2,2) (3,1)
+  G_(3,2), offset 2: (0,1) (1,0) (2,3) (3,2)
+  G_(3,3), offset 3: (0,2) (1,1) (2,0) (3,3)

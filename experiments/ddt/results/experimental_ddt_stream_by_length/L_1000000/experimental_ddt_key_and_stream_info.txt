@@ -1,0 +1,8 @@
+Key and stream information
+================================================================================
+
+Key                         : A6F46DFBCC6A318CEEB093063944EDCB
+Round number r              : 1
+n0                          : 2E
+Stream length               : 1000000 bytes
+Trials per Δx               : 1000000

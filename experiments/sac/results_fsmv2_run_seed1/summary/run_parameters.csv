@@ -1,0 +1,5 @@
+﻿series,seed,samples,rounds,fsm_variant,bit_order,chunk,started,family,alpha_family,alpha_per_round,sac_critical_count_dev,sac_dev_threshold,avalanche_p_threshold,power_at_target_deviation,target_deviation
+FSM PT,1,100000,"1, 2, 3, 4, 5, 6, 7, 8",v2,msb,500,2026-11-14T23:08:00,run,0.01,0.00125,851.0,0.00851,9.765625e-06,0.8278523330583245,0.01
+FSM KEY,1,100000,"1, 2, 3, 4, 5, 6, 7, 8",v2,msb,500,2026-11-14T23:44:43,run,0.01,0.00125,851.0,0.00851,9.765625e-06,0.8278523330583245,0.01
+AES PT,1,100000,"1, 2, 3, 4, 5, 6, 7, 8, 9, 10",n/a,msb,500,2026-11-14T14:42:19,matrix,0.01,0.01,790.0,0.0079,7.8125e-05,0.9084992022695183,0.01
+AES KEY,1,100000,"1, 2, 3, 4, 5, 6, 7, 8, 9, 10",n/a,msb,500,2026-11-14T14:46:20,matrix,0.01,0.01,790.0,0.0079,7.8125e-05,0.9084992022695183,0.01

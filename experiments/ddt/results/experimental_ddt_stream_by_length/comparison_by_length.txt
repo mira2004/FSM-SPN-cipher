@@ -1,0 +1,53 @@
+====================================================================================================
+COMPARISON OF RESULTS FOR DIFFERENT STREAM LENGTHS (one key, one continuous chain n_i)
+====================================================================================================
+Key K = A6F46DFBCC6A318CEEB093063944EDCB, n0 = 2E, round r = 1, stream seed = 20260519
+The stream of length L is the beginning of one and the same stream of maximum length.
+Theoretical DDT averaged over n: DP_max = 0.005890 (Δx = A8, Δy = FF), mean row entropy = 7.987760
+Uniform distribution over the 255 nonzero Δy: 1/255 = 0.00392157, entropy log2(255) = 7.994353
+Chi-square tests: 8; level alpha = 0.05; Bonferroni-corrected threshold alpha/8 = 0.00625
+
+        L |    DP_max | Δx Δy |   H_min |   H_avg |   H_max | TVD theor | TVD 1/255 |  p(n_H) |  p(n_L)
+-------------------------------------------------------------------------------------------------------
+    10000 |  0.007700 | 23 AA |  7.9610 |  7.9693 |  7.9749 |  0.06326 |   0.07402 |  0.5610 |  0.0739
+   100000 |  0.005860 | DA FF |  7.9833 |  7.9859 |  7.9881 |  0.02011 |   0.04304 |  0.9533 |  0.3489
+  1000000 |  0.006072 | A8 FF |  7.9854 |  7.9876 |  7.9894 |  0.00638 |   0.03861 |  0.1605 |  0.6244
+ 10000000 |  0.005898 | A8 FF |  7.9856 |  7.9877 |  7.9896 |  0.00202 |   0.03808 |  0.7458 |  0.8761
+
+CONCLUSIONS
+----------------------------------------------------------------------------------------------------
+L = 10000:
+  DP_max = 0.007700 at Δx = 23, Δy = AA (1.31 of the theoretical 0.005890; 1.96 of 1/255)
+  DDT row entropy: min 7.9610, mean 7.9693, max 7.9749 (theory 7.9878, ideal log2(255) = 7.9944)
+  distance to the theoretical DDT 0.06326, to the uniform 1/255 0.07402
+  n_H: Chi2 = 13.5360, p-value = 0.56097 -> UNIFORM (p-value > 0.00625, Bonferroni-corrected)
+  n_L: Chi2 = 23.5104, p-value = 0.07389 -> UNIFORM (p-value > 0.00625, Bonferroni-corrected)
+
+L = 100000:
+  DP_max = 0.005860 at Δx = DA, Δy = FF (0.99 of the theoretical 0.005890; 1.49 of 1/255)
+  DDT row entropy: min 7.9833, mean 7.9859, max 7.9881 (theory 7.9878, ideal log2(255) = 7.9944)
+  distance to the theoretical DDT 0.02011, to the uniform 1/255 0.04304
+  n_H: Chi2 = 7.1526, p-value = 0.95327 -> UNIFORM (p-value > 0.00625, Bonferroni-corrected)
+  n_L: Chi2 = 16.5114, p-value = 0.34890 -> UNIFORM (p-value > 0.00625, Bonferroni-corrected)
+
+L = 1000000:
+  DP_max = 0.006072 at Δx = A8, Δy = FF (1.03 of the theoretical 0.005890; 1.55 of 1/255)
+  DDT row entropy: min 7.9854, mean 7.9876, max 7.9894 (theory 7.9878, ideal log2(255) = 7.9944)
+  distance to the theoretical DDT 0.00638, to the uniform 1/255 0.03861
+  n_H: Chi2 = 20.3060, p-value = 0.16051 -> UNIFORM (p-value > 0.00625, Bonferroni-corrected)
+  n_L: Chi2 = 12.7138, p-value = 0.62439 -> UNIFORM (p-value > 0.00625, Bonferroni-corrected)
+
+L = 10000000:
+  DP_max = 0.005898 at Δx = A8, Δy = FF (1.00 of the theoretical 0.005890; 1.50 of 1/255)
+  DDT row entropy: min 7.9856, mean 7.9877, max 7.9896 (theory 7.9878, ideal log2(255) = 7.9944)
+  distance to the theoretical DDT 0.00202, to the uniform 1/255 0.03808
+  n_H: Chi2 = 11.0958, p-value = 0.74578 -> UNIFORM (p-value > 0.00625, Bonferroni-corrected)
+  n_L: Chi2 = 9.0276, p-value = 0.87607 -> UNIFORM (p-value > 0.00625, Bonferroni-corrected)
+
+Overall conclusion:
+  * As L grows from 10000 to 10000000, DP_max decreases from 0.007700 to 0.005898 and approaches the theoretical 0.005890;
+    for small L, DP_max is inflated by statistical noise (few pairs per DDT cell).
+  * The mean row entropy grows from 7.9693 to 7.9877 (theory 7.9878).
+  * The distance to the theoretical DDT falls from 0.06326 to 0.00202 (roughly as 1/sqrt(L)), while the distance to the uniform 1/255 stays about 0.038:
+    the experimental DDT converges to the DDT of the automaton averaged over n, not to the uniform distribution.
+  * Uniformity of the nibbles n_H and n_L is not rejected for any length (all p-values > 0.00625 with the Bonferroni correction for 8 tests).
